@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Runtime configuration and data
+config.json
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.dsn
+*.auth
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.zip
+.DS_Store
+Thumbs.db
+
+# Editor and OS files
+.idea/
+.vscode/

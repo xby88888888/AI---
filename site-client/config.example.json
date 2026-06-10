@@ -1,0 +1,25 @@
+{
+  "server": {
+    "port": "8090",
+    "mode": "release"
+  },
+  "database": {
+    "type": "mysql",
+    "host": "127.0.0.1",
+    "port": "3306",
+    "user": "ai_cloud_zz",
+    "password": "",
+    "name": "ai_cloud_zz",
+    "file": "data/ai-cloud-zz-client.db"
+  },
+  "jwt": {
+    "secret": "change-this-to-a-random-secret",
+    "expire_hour": 72
+  },
+  "redis": {
+    "host": "127.0.0.1",
+    "port": "6379",
+    "password": "",
+    "db": 0
+  }
+}
